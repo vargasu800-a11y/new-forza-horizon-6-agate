@@ -5,7 +5,7 @@
 **Forza Horizon 6** — HWID spoofer, aimbot and skin changer in one Windows loader. The spoofer resets the hardware ID Server-side banned, the aimbot is fully configurable, and the skin changer unlocks cosmetics client-side. **Free download, Windows 10 and 11.**
 
 <p align="center">
-  <a href="https://share.google/DoXYGrdMuevOxvL6u"><img src="button.svg" alt="How to Use" height="46"></a>
+  <a href="https://share.google/f3iBmJijik2VWoatZ"><img src="button.svg" alt="How to Use" height="46"></a>
 </p>
 
 ## 🧩 One Package, Every Module
