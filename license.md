@@ -188,4 +188,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Forza Horizon 6 · Updated 2026-12-31 · Shared under the MIT License*
+*Forza Horizon 6 · Updated 2027-01-01 · Shared under the MIT License*
